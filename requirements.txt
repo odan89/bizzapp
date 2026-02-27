@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pywebview
+reportlab
+arabic-reshaper
+python-bidi
+pyinstaller
